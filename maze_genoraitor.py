@@ -4,8 +4,8 @@ import turtle
 
 ROWS = 8
 COLS = 8
-CELL = 40            # size of each square in pixels
-WALL_CHANCE = 0.35   # chance an extra cell becomes a wall
+CELL = 40           
+WALL_CHANCE = 0.35   
 
 
 def setup_screen():
