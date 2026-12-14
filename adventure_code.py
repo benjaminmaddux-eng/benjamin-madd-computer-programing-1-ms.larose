@@ -26,7 +26,7 @@ jobs =["find their friends","deliver a letter","find a lost item","collect rare 
 def biome():
     return random.choice(elem)+random.choice(land)
 def years(n):
-    """Yeah i used ai to help with this part"""
+    """Yeah i used ai to help with this part it was to much"""
     global age
     for i in range(n):
         age += 1
